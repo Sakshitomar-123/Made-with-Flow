@@ -1,0 +1,8 @@
+{
+  "builder\\[id].tsx -> ../../components/Builder": {
+    "id": "builder\\[id].tsx -> ../../components/Builder",
+    "files": [
+      "static/chunks/components_Builder_tsx.js"
+    ]
+  }
+}

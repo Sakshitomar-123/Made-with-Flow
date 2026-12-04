@@ -1,0 +1,29 @@
+{
+  "name": "workflow-builder-poc",
+  "version": "1.0.0",
+  "private": true,
+  "description": "POC - Visual Workflow Builder canvas built with Next.js 12.1 + React 17 + React Flow (trigger, condition, actions, colors, duplicate, execution simulation)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "dagre": "^0.8.5",
+    "next": "12.1.4",
+    "react": "17.0.2",
+    "react-dom": "17.0.2",
+    "react-redux": "^8.0.2",
+    "reactflow": "^11.11.4",
+    "redux": "^4.2.1",
+    "zustand": "^4.5.5"
+  },
+  "devDependencies": {
+    "@types/dagre": "^0.7.52",
+    "@types/node": "^20.14.0",
+    "@types/react": "17.0.45",
+    "@types/react-dom": "^17.0.25",
+    "typescript": "^5.4.5"
+  }
+}
